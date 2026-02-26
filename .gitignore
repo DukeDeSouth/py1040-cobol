@@ -1,0 +1,6 @@
+TAX1040
+*.o
+*.so
+*.dylib
+__pycache__/
+*.pyc
